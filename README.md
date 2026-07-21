@@ -20,6 +20,16 @@ Each folder is self-contained with its own `package.json`, environment variables
 
 ---
 
+## 🔑 Default Admin Credentials
+
+After seeding the database, a default **admin** account is available for testing:
+
+| Field    | Value              |
+| :------- | :----------------- |
+| Email    | `admin@natours.io` |
+| Password | `test1234`         |
+
+
 ## 🧱 Tech Stack
 
 | Layer | Technologies |
